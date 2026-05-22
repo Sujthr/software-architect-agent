@@ -1,0 +1,61 @@
+# Agent runtime state and outputs
+state/
+logs/
+exports/
+
+# Never commit secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# uv
+.uv/
+
+# Claude Code memory
+.claude/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Database (gateway)
+*.db
+*.sqlite
+*.sqlite3
+
+# Crawl4ai cache
+.crawl4ai/
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
